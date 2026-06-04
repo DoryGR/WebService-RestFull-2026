@@ -5,6 +5,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+import com.fasterxml.jackson.annotation.JsonPropertyOrder;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -46,19 +49,19 @@ public class Curso implements Serializable {
 		this.nomecurso = nomecurso;
 	}
 
-	public Integer getIdcurso() {
+	public Integer getIdCurso() {
 		return idcurso;
 	}
 
-	public void setIdcurso(Integer idcurso) {
+	public void setIdCurso(Integer idcurso) {
 		this.idcurso = idcurso;
 	}
 
-	public String getNomecurso() {
+	public String getNomeCurso() {
 		return nomecurso;
 	}
 
-	public void setNomecurso(String nomecurso) {
+	public void setNomeCurso(String nomecurso) {
 		this.nomecurso = nomecurso;
 	}
 
